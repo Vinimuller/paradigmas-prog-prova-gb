@@ -1,0 +1,11 @@
+# Binários compilados
+questao-04/conta
+questao-05/contador
+
+# Arquivos de build C/C++
+*.o
+*.out
+*.dSYM/
+
+# Sistema
+.DS_Store
